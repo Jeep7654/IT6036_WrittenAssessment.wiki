@@ -1,0 +1,1 @@
+Contribute five definitions each to a class glossary
