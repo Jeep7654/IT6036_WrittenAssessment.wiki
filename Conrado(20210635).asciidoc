@@ -1,0 +1,20 @@
+## Security Glossary
+
+#### Encryption – is the method by which information is converted into secret code that hides the information's true meaning. The science of encrypting and decrypting information is called cryptography. In computing, unencrypted data is also known as plaintext, and encrypted data is called ciphertext. The formulas used to encode and decode messages are called encryption algorithms, or ciphers.
+
+#### Authentication – the process to verify that someone is who they claim to be they try access a computer or online service. Authentication technology provides access control for systems by checking to see if a user's credentials match the credentials in a database of authorized users or in a data authentication server.
+#### Intrusion detection system (IDS) – is a monitoring system that detects suspicious activities and generates alerts when they are detected. Based upon these alerts, a security operations center (SOC) analyst or incident responder can investigate the issue and take the appropriate actions to remediate the threat. 
+#### Intrusion prevention system (IPS) – is a network security tool (which can be a hardware device or software) that continuously monitors a network for malicious activity and takes action to prevent it, including reporting, blocking, or dropping it, when it does occur. It is more advanced than an intrusion detection system (IDS), which simply detects malicious activity but cannot take action against it beyond alerting an administrator.
+#### Proxy Server - is a system or router that provides a gateway between users and the internet. Therefore, it helps prevent cyber attackers from entering a private network. It is a server, referred to as an “intermediary” because it goes between end-users and the web pages they visit online.
+
+
+**References**
+_https://www.fortinet.com/resources/cyberglossary/proxy-server_
+
+_https://www.geeksforgeeks.org/types-of-security-mechanism/_
+
+_https://www.techtarget.com/searchsecurity/definition/_
+
+_https://www.vmware.com/topics/glossary/content/intrusion-prevention-system.html_
+
+_https://www.checkpoint.com/cyber-hub/network-security/_
